@@ -1,0 +1,246 @@
+:root {
+  --primary-blue: #0850b0;
+  --primary-blue-dark: #064191;
+  --text-dark: #22262a;
+  --text-heading: #3d434a;
+  --text-muted: #4b525a;
+  --border-accent: #6c8ebc;
+  --bg-page: #eef2f6;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-dark);
+  line-height: 1.5;
+  padding: 24px 16px;
+}
+
+/* Conteneur format A4 */
+.cv-page {
+  max-width: 860px;
+  margin: 0 auto;
+  background-color: var(--white);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+  overflow: hidden;
+}
+
+/* Bande bleue en haut */
+.top-bar {
+  height: 14px;
+  background-color: var(--primary-blue);
+}
+
+/* En-tête */
+.cv-header {
+  padding: 28px 34px 22px;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 22px;
+}
+
+.photo-wrapper {
+  flex-shrink: 0;
+  width: 148px;
+  height: 168px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.photo-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.header-intro h1 {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 2.15rem;
+  font-weight: 800;
+  color: var(--text-heading);
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.header-intro p {
+  font-size: 0.92rem;
+  color: var(--text-dark);
+  line-height: 1.65;
+  text-align: justify;
+}
+
+/* Barre de contact en pilule */
+.contact-bar {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  border-radius: 999px;
+  padding: 10px 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.contact-item:hover {
+  text-decoration: underline;
+}
+
+.contact-item svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* Grille principale à 2 colonnes */
+.cv-body {
+  display: grid;
+  grid-template-columns: 35% 65%;
+  align-items: stretch;
+}
+
+/* Colonne gauche */
+.sidebar {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  border-top-right-radius: 38px;
+  padding: 36px 26px 40px 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.sidebar-section h2 {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.8);
+}
+
+.plain-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.88rem;
+}
+
+.skill-group {
+  margin-bottom: 16px;
+}
+
+.skill-group:last-child {
+  margin-bottom: 0;
+}
+
+.skill-group h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.skill-group h3::before {
+  content: "•";
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.skill-group p {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+/* Colonne droite */
+.main-content {
+  padding: 12px 34px 36px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.content-section h2 {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  letter-spacing: 3.5px;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1.5px solid var(--border-accent);
+}
+
+.entry {
+  margin-bottom: 15px;
+}
+
+.entry:last-child {
+  margin-bottom: 0;
+}
+
+.entry h3 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 3px;
+}
+
+.entry .subtitle,
+.entry .description {
+  font-size: 0.87rem;
+  color: var(--text-muted);
+  line-height: 1.48;
+  margin-bottom: 3px;
+}
+
+.entry .date {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+/* Impression A4 / Export PDF */
+@media print {
+  body {
+    background: none;
+    padding: 0;
+  }
+
+  .cv-page {
+    max-width: 100%;
+    box-shadow: none;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
