@@ -1,180 +1,268 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV - EL KADMIRI RIHAB</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap"
     rel="stylesheet"
-  />
-  <link rel="stylesheet" href="style.css" />
+  >
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="cv-page">
-    <!-- Bande bleue supérieure -->
-    <div class="top-bar" aria-hidden="true"></div>
+<body class="page">
+  <div class="cv">
+    <!-- En-tête : photo + nom + titre + présentation + coordonnées -->
+    <header class="cv__entete">
+      <div class="cv__entete-haut">
+        <img
+          class="cv__photo"
+          src="photo.jpg"
+          alt="Photo de profil d'El Kadmiri Rihab"
+          width="148"
+          height="168"
+        >
 
-    <!-- En-tête : photo + nom + présentation -->
-    <header class="cv-header">
-      <div class="header-top">
-        <div class="photo-wrapper">
-          <img src="photo.jpg" alt="Photo de profil d'El Kadmiri Rihab" />
-        </div>
-
-        <div class="header-intro">
-          <h1>EL KADMIRI RIHAB</h1>
-          <p>
-            Titulaire d'un Diplôme Universitaire de Technologie (DUT), spécialisée en
-            développement web, avec des compétences en programmation, bases de données et
-            conception d'applications informatiques. Rigoureuse, organisée et motivée, je
-            souhaite mettre mes compétences techniques au service de la transformation
-            numérique et de la modernisation des services publics.
+        <div class="cv__intro">
+          <h1 class="cv__nom">EL KADMIRI RIHAB</h1>
+          <p class="cv__titre">Étudiante en Développement des Médias Numériques</p>
+          <p class="cv__presentation">
+            Titulaire d'un DUT en Web Design et Marketing Digital et actuellement en Bachelor
+            Développement des Médias Numériques à l'EST Oujda, je conçois des interfaces web
+            modernes, accessibles et responsives.
           </p>
         </div>
       </div>
 
-      <!-- Barre de contact -->
-      <div class="contact-bar">
-        <a href="tel:0643354739" class="contact-item">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
-          </svg>
-          <span>06 43 35 47 39</span>
-        </a>
+      <!-- Coordonnées -->
+      <ul class="coordonnees">
+        <li class="coordonnees__item">
+          <a href="tel:+212643354739" class="coordonnees__lien">
+            <svg class="coordonnees__icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
+            </svg>
+            <span>06 43 35 47 39</span>
+          </a>
+        </li>
 
-        <a href="mailto:rihabds55@gmail.com" class="contact-item">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
-          </svg>
-          <span>rihabds55@gmail.com</span>
-        </a>
+        <li class="coordonnees__item">
+          <a href="mailto:rihabds55@gmail.com" class="coordonnees__lien">
+            <svg class="coordonnees__icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+            <span>rihabds55@gmail.com</span>
+          </a>
+        </li>
 
-        <div class="contact-item">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
-          </svg>
-          <span>Abdelmalek Assadi N°6, Oujda, Maroc</span>
-        </div>
-      </div>
+        <li class="coordonnees__item">
+          <span class="coordonnees__texte">
+            <svg class="coordonnees__icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+            </svg>
+            <span>Oujda, Maroc</span>
+          </span>
+        </li>
+      </ul>
     </header>
 
     <!-- Corps du CV en deux colonnes -->
-    <div class="cv-body">
+    <main class="cv__corps">
       <!-- Colonne gauche -->
-      <aside class="sidebar">
-        <section class="sidebar-section">
-          <h2>LANGUES</h2>
-          <ul class="plain-list">
-            <li>Arabe : langue maternelle</li>
-            <li>Français : niveau professionnel</li>
-            <li>Anglais : niveau débutant</li>
+      <aside class="cv__colonne-gauche">
+        <section class="rubrique rubrique--laterale">
+          <h2 class="rubrique__titre rubrique__titre--laterale">LANGUES</h2>
+          <ul class="liste-simple">
+            <li class="liste-simple__item">Arabe : langue maternelle</li>
+            <li class="liste-simple__item">Français : niveau professionnel</li>
+            <li class="liste-simple__item">Anglais : niveau débutant</li>
           </ul>
         </section>
 
-        <section class="sidebar-section">
-          <h2>COMPÉTENCES</h2>
+        <section class="rubrique rubrique--laterale">
+          <h2 class="rubrique__titre rubrique__titre--laterale">COMPÉTENCES</h2>
 
-          <div class="skill-group">
-            <h3>Langages de programmation</h3>
-            <p>Java, Python, PHP, JavaScript</p>
+          <div class="competences-groupe">
+            <h3 class="competences-groupe__titre">Langages de programmation</h3>
+            <ul class="competences">
+              <li class="competences__item">Java</li>
+              <li class="competences__item">Python</li>
+              <li class="competences__item">PHP</li>
+              <li class="competences__item competences__item--principale">JavaScript</li>
+            </ul>
           </div>
 
-          <div class="skill-group">
-            <h3>Développement Web</h3>
-            <p>HTML5, CSS3, React.js, Bootstrap, SQL, PostgreSQL</p>
+          <div class="competences-groupe">
+            <h3 class="competences-groupe__titre">Développement Web</h3>
+            <ul class="competences">
+              <li class="competences__item competences__item--principale">HTML5</li>
+              <li class="competences__item competences__item--principale">CSS3</li>
+              <li class="competences__item">React.js</li>
+              <li class="competences__item">Bootstrap</li>
+              <li class="competences__item">SQL</li>
+              <li class="competences__item">PostgreSQL</li>
+            </ul>
           </div>
 
-          <div class="skill-group">
-            <h3>Outils de développement</h3>
-            <p>Git, GitHub, Visual Studio Code</p>
+          <div class="competences-groupe">
+            <h3 class="competences-groupe__titre">Outils de développement</h3>
+            <ul class="competences">
+              <li class="competences__item">Git</li>
+              <li class="competences__item">GitHub</li>
+              <li class="competences__item">VS Code</li>
+            </ul>
           </div>
 
-          <div class="skill-group">
-            <h3>Compétences personnelles</h3>
-            <p>Rigueur, esprit d'analyse, travail en équipe, autonomie et adaptabilité.</p>
+          <div class="competences-groupe">
+            <h3 class="competences-groupe__titre">Compétences personnelles</h3>
+            <p class="competences-groupe__texte">
+              Rigueur, esprit d'analyse, travail en équipe, autonomie et adaptabilité.
+            </p>
           </div>
         </section>
 
-        <section class="sidebar-section">
-          <h2>LOISIRS</h2>
-          <ul class="plain-list">
-            <li>Voyages</li>
-            <li>Cyclisme</li>
-            <li>Sport</li>
+        <section class="rubrique rubrique--laterale">
+          <h2 class="rubrique__titre rubrique__titre--laterale">LOISIRS</h2>
+          <ul class="liste-simple">
+            <li class="liste-simple__item">Voyages</li>
+            <li class="liste-simple__item">Cyclisme</li>
+            <li class="liste-simple__item">Sport</li>
           </ul>
         </section>
       </aside>
 
       <!-- Colonne droite -->
-      <main class="main-content">
-        <section class="content-section">
-          <h2>FORMATION</h2>
+      <div class="cv__colonne-droite">
+        <section class="rubrique">
+          <h2 class="rubrique__titre">FORMATION</h2>
 
-          <article class="entry">
-            <h3>DUT - Web Design et Marketing Digital</h3>
-            <p class="subtitle">École Supérieure de Technologie d'Oujda</p>
-            <p class="date">2024 – 2026</p>
+          <article class="entree">
+            <h3 class="entree__titre">Bachelor Développement des Médias Numériques</h3>
+            <p class="entree__sous-titre">École Supérieure de Technologie d'Oujda (EST Oujda)</p>
+            <p class="entree__date">
+              <time datetime="2026">2026</time> – <time datetime="2027">2027</time> (en cours)
+            </p>
           </article>
 
-          <article class="entry">
-            <h3>Première année de Licence en Physique</h3>
-            <p class="subtitle">Faculté des Sciences, Université Mohammed Premier – Oujda</p>
-            <p class="date">2023 – 2024</p>
+          <article class="entree">
+            <h3 class="entree__titre">DUT - Web Design et Marketing Digital</h3>
+            <p class="entree__sous-titre">École Supérieure de Technologie d'Oujda</p>
+            <p class="entree__date">
+              <time datetime="2024">2024</time> – <time datetime="2026">2026</time>
+            </p>
           </article>
 
-          <article class="entry">
-            <h3>Baccalauréat Sciences Physiques</h3>
-            <p class="subtitle">Lycée Asmae, Oujda</p>
-            <p class="date">2022 – 2023</p>
+          <article class="entree">
+            <h3 class="entree__titre">Première année de Licence en Physique</h3>
+            <p class="entree__sous-titre">Faculté des Sciences, Université Mohammed Premier – Oujda</p>
+            <p class="entree__date">
+              <time datetime="2023">2023</time> – <time datetime="2024">2024</time>
+            </p>
+          </article>
+
+          <article class="entree">
+            <h3 class="entree__titre">Baccalauréat Sciences Physiques</h3>
+            <p class="entree__sous-titre">Lycée Asmae, Oujda</p>
+            <p class="entree__date">
+              <time datetime="2022">2022</time> – <time datetime="2023">2023</time>
+            </p>
           </article>
         </section>
 
-        <section class="content-section">
-          <h2>EXPÉRIENCE</h2>
+        <section class="rubrique">
+          <h2 class="rubrique__titre">EXPÉRIENCE</h2>
 
-          <article class="entry">
-            <h3>Ancienne Responsable Projets | Club CodeX</h3>
-            <p class="description">
+          <article class="entree">
+            <h3 class="entree__titre">Stagiaire en Développement Web</h3>
+            <p class="entree__description">
+              Développement d'interfaces web interactives et contribution à la plateforme de
+              gestion de l'association.
+            </p>
+            <p class="entree__date">
+              Du <time datetime="2026-04-13">13/04/2026</time> au
+              <time datetime="2026-06-07">07/06/2026</time> | Association ADAMS, Oujda
+            </p>
+          </article>
+
+          <article class="entree">
+            <h3 class="entree__titre">Ancienne Responsable Projets | Club CodeX</h3>
+            <p class="entree__description">
               Membre du club puis Responsable Projets en 2025, chargée de la coordination
               des projets et du travail en équipe.
             </p>
-            <p class="date">2025 – 2026 | EST Oujda</p>
+            <p class="entree__date">
+              <time datetime="2025">2025</time> – <time datetime="2026">2026</time> | EST Oujda
+            </p>
           </article>
 
-          <article class="entry">
-            <h3>Stagiaire en Analyse de Données</h3>
-            <p class="description">
+          <article class="entree">
+            <h3 class="entree__titre">Stagiaire en Analyse de Données</h3>
+            <p class="entree__description">
               Création de tableaux de bord interactifs et de rapports visuels sur Power BI
               pour l'analyse des données du service informatique.
             </p>
-            <p class="date">Juin 2025 – Juillet 2025 | Kyntus Networks, Oujda</p>
+            <p class="entree__date">
+              <time datetime="2025-06">Juin 2025</time> –
+              <time datetime="2025-07">Juillet 2025</time> | Kyntus Networks, Oujda
+            </p>
           </article>
 
-          <article class="entry">
-            <h3>Stagiaire en développement Front-End</h3>
-            <p class="description">
+          <article class="entree">
+            <h3 class="entree__titre">Stagiaire en Développement Front-End</h3>
+            <p class="entree__description">
               Conception et développement d'un site web statique responsive pour présenter
               les services de l'hôpital.
             </p>
-            <p class="date">Juillet 2025 – Août 2025 | HÔPITAL AL FARABI, Oujda</p>
-          </article>
-        </section>
-
-        <section class="content-section">
-          <h2>PROJETS</h2>
-
-          <article class="entry">
-            <h3>Plateforme Web – Association ADAMS</h3>
-            <p class="description">
-              Développement d'une application web avec React, Tailwind CSS et Supabase.
-              Création d'interfaces interactives et d'un tableau de bord de gestion.
+            <p class="entree__date">
+              <time datetime="2025-07">Juillet 2025</time> –
+              <time datetime="2025-08">Août 2025</time> | Hôpital Al Farabi, Oujda
             </p>
           </article>
         </section>
-      </main>
-    </div>
+
+        <section class="rubrique">
+          <h2 class="rubrique__titre">PROJETS</h2>
+
+          <article class="entree">
+            <h3 class="entree__titre">Plateforme Web – Association ADAMS</h3>
+            <p class="entree__description">
+              Développement d'une application web avec React, Tailwind CSS et Supabase.
+              Création d'interfaces interactives et d'un tableau de bord de gestion.
+            </p>
+            <p class="entree__date">
+              <time datetime="2026">2026</time> | Association ADAMS
+            </p>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <!-- Pied de page avec liens GitHub et LinkedIn -->
+    <footer class="cv__pied">
+      <ul class="liens-sociaux">
+        <li class="liens-sociaux__item">
+          <a
+            class="liens-sociaux__lien"
+            href="https://github.com/rihab-elkadmiri"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </li>
+        <li class="liens-sociaux__item">
+          <a
+            class="liens-sociaux__lien"
+            href="https://www.linkedin.com/in/rihab-elkadmiri"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+        </li>
+      </ul>
+    </footer>
   </div>
 </body>
 </html>
