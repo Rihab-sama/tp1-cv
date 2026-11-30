@@ -1,76 +1,50 @@
-/* 1. Reset box-sizing */
-*,
-*::before,
-*::after {
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap");
+
+/* Reset */
+* {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-/* 2. Variables CSS — Palette bleue et blanche */
+/* Couleurs */
 :root {
-  /* Couleurs */
   --couleur-bleu: #0850b0;
   --couleur-bleu-fonce: #064191;
+  --couleur-bleu-clair: #dbeafe;
   --couleur-fond-page: #eef2f6;
   --couleur-blanc: #ffffff;
   --couleur-texte: #22262a;
-  --couleur-texte-titre: #1e293b;
   --couleur-texte-secondaire: #4b525a;
-  --couleur-bordure-accent: #6c8ebc;
-  --couleur-bordure-claire: rgba(255, 255, 255, 0.35);
-  --couleur-bordure-titre-lateral: rgba(255, 255, 255, 0.8);
-  --couleur-texte-lateral: rgba(255, 255, 255, 0.94);
-  --couleur-badge-fond: rgba(255, 255, 255, 0.14);
-  --couleur-ombre: rgba(15, 23, 42, 0.12);
-  --couleur-ombre-photo: rgba(0, 0, 0, 0.12);
-  --couleur-bordure-pied: #dbe3ed;
+  --couleur-bordure: #cbd5e1;
   --couleur-focus: #f59e0b;
-
-  /* Espacements */
-  --espace-xs: 0.25rem;
-  --espace-sm: 0.5rem;
-  --espace-md: 1rem;
-  --espace-lg: 1.5rem;
-  --espace-xl: 2rem;
-
-  /* Arrondis */
-  --arrondi-sm: 0.375rem;
-  --arrondi-md: 0.625rem;
-  --arrondi-colonne: 2.375rem;
-  --arrondi-pill: 9999px;
 }
 
-/* Base de la page */
 .page {
   font-family: "Open Sans", Arial, sans-serif;
   background-color: var(--couleur-fond-page);
   color: var(--couleur-texte);
-  line-height: 1.55;
-  padding: var(--espace-md);
+  line-height: 1.6;
+  padding: 16px;
 }
 
-/* Conteneur principal centré avec largeur maximale en rem */
 .cv {
-  max-width: 54rem;
+  max-width: 860px;
   margin: 0 auto;
   background-color: var(--couleur-blanc);
-  border-top: 0.875rem solid var(--couleur-bleu);
-  box-shadow: 0 12px 32px var(--couleur-ombre);
-  overflow: hidden;
+  border: 1px solid var(--couleur-bordure);
+  border-top: 14px solid var(--couleur-bleu);
 }
 
-/* Focus clavier visible */
 .coordonnees__lien:focus-visible,
 .liens-sociaux__lien:focus-visible {
   outline: 2px solid var(--couleur-focus);
   outline-offset: 2px;
-  border-radius: var(--arrondi-sm);
 }
 
-/* En-tête (mobile d'abord : empilé) */
+/* En-tête */
 .cv__entete {
-  padding: var(--espace-lg);
+  padding: 24px;
 }
 
 .cv__entete-haut {
@@ -78,120 +52,101 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: var(--espace-lg);
-  margin-bottom: var(--espace-lg);
+  gap: 24px;
+  margin-bottom: 24px;
 }
 
 .cv__photo {
-  flex-shrink: 0;
-  width: 9.25rem;
-  height: 10.5rem;
-  border-radius: var(--arrondi-md);
+  width: 144px;
+  height: 168px;
+  border-radius: 10px;
   object-fit: cover;
-  box-shadow: 0 4px 12px var(--couleur-ombre-photo);
-  display: block;
 }
 
 .cv__nom {
   font-family: "Montserrat", Arial, sans-serif;
-  font-size: 2rem;
+  font-size: 32px;
   font-weight: 800;
-  color: var(--couleur-texte-titre);
-  letter-spacing: 0.05em;
-  line-height: 1.2;
-  margin-bottom: var(--espace-xs);
+  color: var(--couleur-texte);
+  margin-bottom: 4px;
 }
 
 .cv__titre {
   font-family: "Montserrat", Arial, sans-serif;
-  font-size: 1rem;
+  font-size: 16px;
   font-weight: 600;
   color: var(--couleur-bleu);
-  margin-bottom: var(--espace-sm);
+  margin-bottom: 8px;
 }
 
 .cv__presentation {
-  font-size: 0.94rem;
+  font-size: 15px;
   color: var(--couleur-texte);
-  line-height: 1.6;
 }
 
-/* Barre de contact en pilule */
 .coordonnees {
   list-style: none;
   background-color: var(--couleur-bleu);
   color: var(--couleur-blanc);
-  border-radius: var(--arrondi-md);
-  padding: var(--espace-sm) var(--espace-md);
+  border-radius: 10px;
+  padding: 8px 16px;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: var(--espace-sm);
+  gap: 8px;
 }
 
 .coordonnees__lien,
 .coordonnees__texte {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--espace-sm);
   color: var(--couleur-blanc);
   text-decoration: none;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-size: 14px;
 }
 
 .coordonnees__lien:hover {
   text-decoration: underline;
 }
 
-.coordonnees__icone {
-  width: 1.0625rem;
-  height: 1.0625rem;
-  flex-shrink: 0;
-}
-
-/* Corps du CV (mobile d'abord : 1 colonne) */
+/* Corps du CV */
 .cv__corps {
   display: flex;
   flex-direction: column;
 }
 
-/* Colonne gauche bleue */
 .cv__colonne-gauche {
   background-color: var(--couleur-bleu);
   color: var(--couleur-blanc);
-  padding: var(--espace-lg);
+  padding: 24px;
   display: flex;
   flex-direction: column;
-  gap: var(--espace-lg);
+  gap: 24px;
 }
 
 .rubrique__titre {
   font-family: "Montserrat", Arial, sans-serif;
-  font-size: 1.05rem;
+  font-size: 17px;
   font-weight: 700;
-  color: var(--couleur-texte-titre);
-  letter-spacing: 0.16em;
-  padding-bottom: var(--espace-xs);
-  margin-bottom: var(--espace-md);
-  border-bottom: 1.5px solid var(--couleur-bordure-accent);
+  color: var(--couleur-texte);
+  padding-bottom: 4px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--couleur-bleu-clair);
 }
 
 .rubrique__titre--laterale {
   color: var(--couleur-blanc);
-  border-bottom-color: var(--couleur-bordure-titre-lateral);
+  border-bottom-color: var(--couleur-blanc);
 }
 
 .liste-simple {
   list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: var(--espace-sm);
-  font-size: 0.9rem;
+  font-size: 14px;
+}
+
+.liste-simple__item {
+  margin-bottom: 8px;
 }
 
 .competences-groupe {
-  margin-bottom: var(--espace-md);
+  margin-bottom: 16px;
 }
 
 .competences-groupe:last-child {
@@ -199,52 +154,45 @@
 }
 
 .competences-groupe__titre {
-  font-size: 0.9rem;
+  font-size: 14px;
   font-weight: 700;
-  margin-bottom: var(--espace-sm);
-  color: var(--couleur-blanc);
+  margin-bottom: 8px;
 }
 
 .competences-groupe__texte {
-  font-size: 0.88rem;
-  line-height: 1.55;
-  color: var(--couleur-texte-lateral);
+  font-size: 14px;
 }
 
-/* Étiquettes de compétences avec flex-wrap */
 .competences {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: var(--espace-xs);
+  gap: 4px;
 }
 
 .competences__item {
-  padding: var(--espace-xs) var(--espace-sm);
-  font-size: 0.82rem;
+  padding: 4px 8px;
+  font-size: 13px;
   color: var(--couleur-blanc);
-  background-color: var(--couleur-badge-fond);
-  border: 1px solid var(--couleur-bordure-claire);
-  border-radius: var(--arrondi-sm);
+  border: 1px solid var(--couleur-blanc);
+  border-radius: 6px;
 }
 
 .competences__item--principale {
   font-weight: 700;
   background-color: var(--couleur-blanc);
   color: var(--couleur-bleu);
-  border-color: var(--couleur-blanc);
 }
 
-/* Colonne droite blanche */
 .cv__colonne-droite {
-  padding: var(--espace-lg);
+  padding: 24px;
   display: flex;
   flex-direction: column;
-  gap: var(--espace-lg);
+  gap: 24px;
 }
 
 .entree {
-  margin-bottom: var(--espace-md);
+  margin-bottom: 16px;
 }
 
 .entree:last-child {
@@ -252,30 +200,29 @@
 }
 
 .entree__titre {
-  font-size: 1rem;
+  font-size: 16px;
   font-weight: 700;
   color: var(--couleur-texte);
-  margin-bottom: var(--espace-xs);
+  margin-bottom: 4px;
 }
 
 .entree__sous-titre,
 .entree__description {
-  font-size: 0.9rem;
+  font-size: 14px;
   color: var(--couleur-texte-secondaire);
-  line-height: 1.5;
-  margin-bottom: var(--espace-xs);
+  margin-bottom: 4px;
 }
 
 .entree__date {
-  font-size: 0.84rem;
+  font-size: 13px;
   font-weight: 600;
   color: var(--couleur-bleu-fonce);
 }
 
 /* Pied de page */
 .cv__pied {
-  padding: var(--espace-md) var(--espace-lg);
-  border-top: 1px solid var(--couleur-bordure-pied);
+  padding: 16px 24px;
+  border-top: 1px solid var(--couleur-bordure);
   background-color: var(--couleur-fond-page);
 }
 
@@ -284,17 +231,16 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: var(--espace-md);
+  gap: 16px;
 }
 
 .liens-sociaux__lien {
-  display: inline-block;
-  padding: var(--espace-xs) var(--espace-lg);
-  font-size: 0.9rem;
+  padding: 4px 24px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--couleur-blanc);
   background-color: var(--couleur-bleu);
-  border-radius: var(--arrondi-pill);
+  border-radius: 999px;
   text-decoration: none;
 }
 
@@ -302,48 +248,37 @@
   background-color: var(--couleur-bleu-fonce);
 }
 
-/* Responsive : mise en page sur 2 colonnes à partir de 768px */
+/* Responsive tablette et ordinateur */
 @media (min-width: 768px) {
   .page {
-    padding: var(--espace-lg) var(--espace-md);
-  }
-
-  .cv__entete {
-    padding: var(--espace-lg) var(--espace-xl) var(--espace-md);
+    padding: 24px;
   }
 
   .cv__entete-haut {
     flex-direction: row;
     text-align: left;
-    gap: var(--espace-lg);
-  }
-
-  .cv__nom {
-    font-size: 2.15rem;
   }
 
   .coordonnees {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: space-between;
-    align-items: center;
-    border-radius: var(--arrondi-pill);
-    padding: var(--espace-sm) var(--espace-lg);
+    border-radius: 999px;
+    padding: 8px 24px;
   }
 
   .cv__corps {
     flex-direction: row;
-    align-items: stretch;
   }
 
   .cv__colonne-gauche {
-    flex: 0 0 35%;
-    border-top-right-radius: var(--arrondi-colonne);
-    padding: var(--espace-xl) var(--espace-lg);
+    flex: 1;
+    border-top-right-radius: 38px;
+    padding: 32px 24px;
   }
 
   .cv__colonne-droite {
-    flex: 1;
-    padding: var(--espace-md) var(--espace-xl) var(--espace-xl);
+    flex: 2;
+    padding: 24px 32px;
   }
 }

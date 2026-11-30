@@ -4,17 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV - EL KADMIRI RIHAB</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap"
-    rel="stylesheet"
-  >
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="page">
   <div class="cv">
-    <!-- En-tête : photo + nom + titre + présentation + coordonnées -->
+    <!-- En-tête -->
     <header class="cv__entete">
       <div class="cv__entete-haut">
         <img
@@ -24,8 +18,7 @@
           width="148"
           height="168"
         >
-
-        <div class="cv__intro">
+        <div>
           <h1 class="cv__nom">EL KADMIRI RIHAB</h1>
           <p class="cv__titre">Étudiante en Développement des Médias Numériques</p>
           <p class="cv__presentation">
@@ -36,42 +29,24 @@
         </div>
       </div>
 
-      <!-- Coordonnées -->
       <ul class="coordonnees">
-        <li class="coordonnees__item">
-          <a href="tel:+212643354739" class="coordonnees__lien">
-            <svg class="coordonnees__icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
-            </svg>
-            <span>06 43 35 47 39</span>
-          </a>
+        <li>
+          <a href="tel:+212643354739" class="coordonnees__lien">06 43 35 47 39</a>
         </li>
-
-        <li class="coordonnees__item">
-          <a href="mailto:rihabds55@gmail.com" class="coordonnees__lien">
-            <svg class="coordonnees__icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
-            </svg>
-            <span>rihabds55@gmail.com</span>
-          </a>
+        <li>
+          <a href="mailto:rihabds55@gmail.com" class="coordonnees__lien">rihabds55@gmail.com</a>
         </li>
-
-        <li class="coordonnees__item">
-          <span class="coordonnees__texte">
-            <svg class="coordonnees__icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
-            </svg>
-            <span>Oujda, Maroc</span>
-          </span>
+        <li>
+          <span class="coordonnees__texte">Oujda, Maroc</span>
         </li>
       </ul>
     </header>
 
-    <!-- Corps du CV en deux colonnes -->
+    <!-- Corps du CV -->
     <main class="cv__corps">
       <!-- Colonne gauche -->
       <aside class="cv__colonne-gauche">
-        <section class="rubrique rubrique--laterale">
+        <section>
           <h2 class="rubrique__titre rubrique__titre--laterale">LANGUES</h2>
           <ul class="liste-simple">
             <li class="liste-simple__item">Arabe : langue maternelle</li>
@@ -80,7 +55,7 @@
           </ul>
         </section>
 
-        <section class="rubrique rubrique--laterale">
+        <section>
           <h2 class="rubrique__titre rubrique__titre--laterale">COMPÉTENCES</h2>
 
           <div class="competences-groupe">
@@ -122,7 +97,7 @@
           </div>
         </section>
 
-        <section class="rubrique rubrique--laterale">
+        <section>
           <h2 class="rubrique__titre rubrique__titre--laterale">LOISIRS</h2>
           <ul class="liste-simple">
             <li class="liste-simple__item">Voyages</li>
@@ -134,7 +109,7 @@
 
       <!-- Colonne droite -->
       <div class="cv__colonne-droite">
-        <section class="rubrique">
+        <section>
           <h2 class="rubrique__titre">FORMATION</h2>
 
           <article class="entree">
@@ -170,7 +145,7 @@
           </article>
         </section>
 
-        <section class="rubrique">
+        <section>
           <h2 class="rubrique__titre">EXPÉRIENCE</h2>
 
           <article class="entree">
@@ -220,46 +195,17 @@
             </p>
           </article>
         </section>
-
-        <section class="rubrique">
-          <h2 class="rubrique__titre">PROJETS</h2>
-
-          <article class="entree">
-            <h3 class="entree__titre">Plateforme Web – Association ADAMS</h3>
-            <p class="entree__description">
-              Développement d'une application web avec React, Tailwind CSS et Supabase.
-              Création d'interfaces interactives et d'un tableau de bord de gestion.
-            </p>
-            <p class="entree__date">
-              <time datetime="2026">2026</time> | Association ADAMS
-            </p>
-          </article>
-        </section>
       </div>
     </main>
 
-    <!-- Pied de page avec liens GitHub et LinkedIn -->
+    <!-- Pied de page -->
     <footer class="cv__pied">
       <ul class="liens-sociaux">
-        <li class="liens-sociaux__item">
-          <a
-            class="liens-sociaux__lien"
-            href="https://github.com/rihab-elkadmiri"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-          </a>
+        <li>
+          <a class="liens-sociaux__lien" href="https://github.com/rihab-elkadmiri" target="_blank">GitHub</a>
         </li>
-        <li class="liens-sociaux__item">
-          <a
-            class="liens-sociaux__lien"
-            href="https://www.linkedin.com/in/rihab-elkadmiri"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            LinkedIn
-          </a>
+        <li>
+          <a class="liens-sociaux__lien" href="https://www.linkedin.com/in/rihab-elkadmiri" target="_blank">LinkedIn</a>
         </li>
       </ul>
     </footer>
